@@ -6,7 +6,7 @@ import { PORTFOLIO_DATA } from './constants';
 function Layout({ children }: { children: React.ReactNode }) {
   return (
     <div className="min-h-screen bg-brand-bg text-brand-ink font-sans selection:bg-brand-yellow selection:text-brand-ink">
-      <nav className="fixed top-6 left-1/2 -translate-x-1/2 z-50 w-[calc(100%-3rem)] max-w-2xl px-4">
+      <nav className="fixed top-6 left-1/2 -translate-x-1/2 z-50 w-full sm:w-[calc(100%-3rem)] max-w-2xl px-4">
         <div className="bg-brand-bg/80 backdrop-blur-md px-6 h-14 rounded-2xl flex items-center justify-between border-2 border-brand-ink brutal-shadow">
           <a href="#" className="text-xl font-display tracking-tight flex items-center gap-2">
             <motion.span 
@@ -31,7 +31,7 @@ function Layout({ children }: { children: React.ReactNode }) {
       
       <footer className="py-20 border-t-2 border-brand-ink/5 overflow-hidden">
         <div className="max-w-7xl mx-auto px-6 flex flex-col items-center gap-8">
-          <div className="text-[12vw] font-display opacity-5 select-none leading-none tracking-tighter uppercase whitespace-nowrap">
+          <div className="text-[12vw] font-display opacity-5 select-none leading-none tracking-tighter uppercase md:whitespace-nowrap">
             {PORTFOLIO_DATA.about.name}
           </div>
           <div className="text-center text-brand-ink/40 text-[10px] font-mono tracking-widest uppercase">

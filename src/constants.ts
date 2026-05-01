@@ -77,11 +77,8 @@ export const PORTFOLIO_DATA = {
     {
       "category": "Core Tools",
       "items": [
-        "Python",
-        "Git",
-        "Jupyter Notebooks",
-        "Docker",
-        "Linux Shell"
+          "Python",
+          "Jupyter Notebooks"
       ]
     }
   ],
