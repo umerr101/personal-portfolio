@@ -1,3 +1,5 @@
+import avatarImg from '../assets/formal.jpeg';
+
 export const PORTFOLIO_DATA = {
   about: {
     name: "Umer Khalil",
@@ -5,7 +7,7 @@ export const PORTFOLIO_DATA = {
     bio: "Passionate about building predictive models and discovering patterns in complex datasets. I specialize in classical machine learning algorithms including supervised and unsupervised learning, focusing on clear, actionable data insights.",
     email: "khalilumer92@gmail.com",
     location: "Islamabad, Pakistan",
-    avatar: "/assets/formal.jpeg",
+    avatar: avatarImg,
     social: {
       github: "https://github.com/umerr101",
       linkedin: "https://www.linkedin.com/in/umer-khalil-213a20282/",
