@@ -1,0 +1,53 @@
+@import url('https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@300;400;500;600;700;800&family=JetBrains+Mono:wght@400;500;700&family=Bricolage+Grotesque:opsz,wght@12..96,800&display=swap');
+@import "tailwindcss";
+
+@theme {
+  --font-sans: "Plus Jakarta Sans", ui-sans-serif, system-ui, sans-serif;
+  --font-display: "Bricolage Grotesque", sans-serif;
+  --font-mono: "JetBrains Mono", ui-monospace, SFMono-Regular, monospace;
+  --color-brand-bg: #FDFCF6;
+  --color-brand-ink: #111111;
+  --color-brand-accent: #3B82F6;
+  --color-brand-yellow: #FFD600;
+}
+
+@layer base {
+  html {
+    scroll-behavior: smooth;
+  }
+  
+  body {
+    background-color: var(--color-brand-bg);
+    color: var(--color-brand-ink);
+    overflow-x: hidden;
+  }
+
+  ::selection {
+    background-color: var(--color-brand-yellow);
+    color: var(--color-brand-ink);
+  }
+}
+
+@layer utilities {
+  .per-3d {
+    perspective: 1000px;
+  }
+  
+  .glass {
+    background: rgba(255, 255, 255, 0.7);
+    backdrop-filter: blur(10px);
+    border: 1px solid rgba(0, 0, 0, 0.05);
+  }
+
+  .paper-shadow {
+    box-shadow: 4px 4px 0px rgba(0, 0, 0, 0.1);
+  }
+
+  .brutal-border {
+    border: 2px solid var(--color-brand-ink);
+  }
+
+  .brutal-shadow {
+    box-shadow: 6px 6px 0px var(--color-brand-ink);
+  }
+}
